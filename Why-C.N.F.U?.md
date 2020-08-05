@@ -1,0 +1,4 @@
+Welcome to the cnfreeurl.github.io wiki!
+
+CNFU是一个免费域名提供平台，同时还支持短地址.
+不过就是没人看qaqaqaqaqaqaqqaqqaqaqaqqaqaqdsed3ydeyuugwdygweyudfewtdfedftyfddlwcgiufu(作者疯了)
